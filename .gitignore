@@ -6,4 +6,4 @@ dist/
 .env.*
 !.env.example
 # Supabase CLI's local cache
-supabase/.temp/
+**/supabase/.temp/
